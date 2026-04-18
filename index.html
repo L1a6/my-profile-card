@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Larry David - Profile Card</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-testid="test-page-body">
+    <article class="card" data-state="#about" data-testid="test-profile-card" aria-label="Profile card">
+      <header class="card-header" data-testid="test-card-header">
+        <div class="card-cover" data-testid="test-card-cover" style="background-image: url('./avatar.jfif')"></div>
+        <figure class="card-avatar-shell" data-testid="test-avatar-figure">
+          <img
+            class="card-avatar"
+            src="./avatar.jfif"
+            alt="Portrait of Larry David, frontend developer"
+            data-testid="test-user-avatar"
+          />
+          <figcaption class="sr-only" data-testid="test-avatar-caption">Larry David profile photo</figcaption>
+        </figure>
+        <h1 class="card-fullname" data-testid="test-user-name">Larry David</h1>
+        <h2 class="card-jobtitle" data-testid="test-user-title">Frontend Developer</h2>
+      </header>
+
+      <div class="card-main" data-testid="test-card-main">
+        <section class="card-section is-active" id="about" data-testid="test-about-section" aria-label="About">
+          <div class="card-content" data-testid="test-about-content">
+            <div class="card-subtitle" data-testid="test-about-subtitle">ABOUT</div>
+            <p class="card-desc" data-testid="test-user-bio">
+              I am Larry David, a frontend developer focused on clean interfaces, responsive layouts, and
+              accessible user experiences that feel simple and relatable.
+            </p>
+            <p class="card-time" data-testid="test-time-wrapper">
+              Current epoch time (ms):
+              <time id="user-time" data-testid="test-user-time" aria-live="polite"></time>
+            </p>
+
+            <section class="card-list-block" data-testid="test-hobbies-block" aria-label="Hobbies section">
+              <h3 class="card-subtitle card-subtitle-sm" data-testid="test-hobbies-title">HOBBIES</h3>
+              <ul class="card-list" data-testid="test-user-hobbies">
+                <li data-testid="test-hobby-item-1">Playing football on weekends</li>
+                <li data-testid="test-hobby-item-2">Listening to Afrobeats playlists</li>
+                <li data-testid="test-hobby-item-3">Watching travel documentaries</li>
+              </ul>
+            </section>
+
+            <section class="card-list-block" data-testid="test-dislikes-block" aria-label="Dislikes section">
+              <h3 class="card-subtitle card-subtitle-sm" data-testid="test-dislikes-title">DISLIKES</h3>
+              <ul class="card-list" data-testid="test-user-dislikes">
+                <li data-testid="test-dislike-item-1">Traffic jams</li>
+                <li data-testid="test-dislike-item-2">Noisy environments</li>
+                <li data-testid="test-dislike-item-3">Cold coffee</li>
+              </ul>
+            </section>
+          </div>
+
+          <nav class="card-social" data-testid="test-user-social-links" aria-label="Social links">
+            <a
+              href="https://www.airtable.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-airtable"
+              aria-label="Airtable"
+            >
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M15.997 3.985h2.191V.169C17.81.117 16.51 0 14.996 0c-3.159 0-5.323 1.987-5.323 5.639V9H6.187v4.266h3.486V24h4.274V13.267h3.345l.531-4.266h-3.877V6.062c.001-1.233.333-2.077 2.051-2.077z" />
+              </svg>
+            </a>
+            <a
+              href="https://x.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-twitter"
+              aria-label="Twitter"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true">
+                <path d="M512 97.248c-19.04 8.352-39.328 13.888-60.48 16.576 21.76-12.992 38.368-33.408 46.176-58.016-20.288 12.096-42.688 20.64-66.56 25.408C411.872 60.704 384.416 48 354.464 48c-58.112 0-104.896 47.168-104.896 104.992 0 8.32.704 16.32 2.432 23.936-87.264-4.256-164.48-46.08-216.352-109.792-9.056 15.712-14.368 33.696-14.368 53.056 0 36.352 18.72 68.576 46.624 87.232-16.864-.32-33.408-5.216-47.424-12.928v1.152c0 51.008 36.384 93.376 84.096 103.136-8.544 2.336-17.856 3.456-27.52 3.456-6.72 0-13.504-.384-19.872-1.792 13.6 41.568 52.192 72.128 98.08 73.12-35.712 27.936-81.056 44.768-130.144 44.768-8.608 0-16.864-.384-25.12-1.44C46.496 446.88 101.6 464 161.024 464c193.152 0 298.752-160 298.752-298.688 0-4.64-.16-9.12-.384-13.568 20.832-14.784 38.336-33.248 52.608-54.496z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-instagram"
+              aria-label="Instagram"
+            >
+              <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M301 256c0 24.852-20.148 45-45 45s-45-20.148-45-45 20.148-45 45-45 45 20.148 45 45zm0 0" />
+                <path d="M332 120H180c-33.086 0-60 26.914-60 60v152c0 33.086 26.914 60 60 60h152c33.086 0 60-26.914 60-60V180c0-33.086-26.914-60-60-60zm-76 211c-41.355 0-75-33.645-75-75s33.645-75 75-75 75 33.645 75 75-33.645 75-75 75zm86-146c-8.285 0-15-6.715-15-15s6.715-15 15-15 15 6.715 15 15-6.715 15-15 15zm0 0" />
+                <path d="M377 0H135C60.562 0 0 60.563 0 135v242c0 74.438 60.563 135 135 135h242c74.438 0 135-60.563 135-135V135C512 60.562 451.437 0 377 0zm45 332c0 49.625-40.375 90-90 90H180c-49.625 0-90-40.375-90-90V180c0-49.625 40.375-90 90-90h152c49.625 0 90 40.375 90 90zm0 0" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-linkedin"
+              aria-label="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M23.994 24v-.001H24v-8.802c0-4.306-.927-7.623-5.961-7.623-2.42 0-4.044 1.328-4.707 2.587h-.07V7.976H8.489v16.023h4.97v-7.934c0-2.089.396-4.109 2.983-4.109 2.549 0 2.587 2.384 2.587 4.243V24zM.396 7.977h4.976V24H.396zM2.882 0C1.291 0 0 1.291 0 2.882s1.291 2.909 2.882 2.909 2.882-1.318 2.882-2.909A2.884 2.884 0 002.882 0z" />
+              </svg>
+            </a>
+          </nav>
+        </section>
+
+        <section class="card-section" id="experience" data-testid="test-experience-section" aria-label="Experience">
+          <div class="card-content" data-testid="test-experience-content">
+            <div class="card-subtitle" data-testid="test-experience-title">WORK EXPERIENCE</div>
+            <div class="card-timeline" data-testid="test-timeline">
+              <div class="card-item" data-year="2019" data-testid="test-exp-item-1">
+                <div class="card-item-title" data-testid="test-exp-title-1">
+                  Front-end Intern at <span>PixelCore</span>
+                </div>
+                <div class="card-item-desc" data-testid="test-exp-desc-1">
+                  Worked on responsive landing pages and reusable UI sections.
+                </div>
+              </div>
+              <div class="card-item" data-year="2021" data-testid="test-exp-item-2">
+                <div class="card-item-title" data-testid="test-exp-title-2">
+                  UI Developer at <span>SkillBridge</span>
+                </div>
+                <div class="card-item-desc" data-testid="test-exp-desc-2">
+                  Built clean onboarding interfaces and improved accessibility scores.
+                </div>
+              </div>
+              <div class="card-item" data-year="2023" data-testid="test-exp-item-3">
+                <div class="card-item-title" data-testid="test-exp-title-3">
+                  Frontend Engineer at <span>GrowthPay</span>
+                </div>
+                <div class="card-item-desc" data-testid="test-exp-desc-3">
+                  Implemented dashboard components and collaborated with product teams.
+                </div>
+              </div>
+              <div class="card-item" data-year="2025" data-testid="test-exp-item-4">
+                <div class="card-item-title" data-testid="test-exp-title-4">
+                  Senior Frontend Developer at <span>Freelance</span>
+                </div>
+                <div class="card-item-desc" data-testid="test-exp-desc-4">
+                  Delivered fast, accessible websites for startups and creators.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-section" id="contact" data-testid="test-contact-section" aria-label="Contact">
+          <div class="card-content" data-testid="test-contact-content">
+            <div class="card-subtitle" data-testid="test-contact-title">CONTACT</div>
+            <div class="card-contact-wrapper" data-testid="test-contact-wrapper">
+              <div class="card-contact" data-testid="test-contact-address">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Ikeja, Lagos, Nigeria
+              </div>
+              <div class="card-contact" data-testid="test-contact-phone">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                </svg>
+                +234 801 234 5678
+              </div>
+              <div class="card-contact" data-testid="test-contact-email">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <path d="M22 6l-10 7L2 6" />
+                </svg>
+                larrydavidfrontend@gmail.com
+              </div>
+              <a
+                class="contact-me"
+                href="https://airtable.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-contact-cta"
+              >
+                WORK TOGETHER
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <div class="card-buttons" data-testid="test-card-buttons">
+          <button type="button" data-section="#about" class="is-active" data-testid="test-button-about">
+            ABOUT
+          </button>
+          <button type="button" data-section="#experience" data-testid="test-button-experience">
+            EXPERIENCE
+          </button>
+          <button type="button" data-section="#contact" data-testid="test-button-contact">CONTACT</button>
+        </div>
+      </div>
+    </article>
+  </body>
+</html>
