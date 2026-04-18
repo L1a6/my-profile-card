@@ -10,7 +10,11 @@
   <body data-testid="test-page-body">
     <article class="card" data-state="#about" data-testid="test-profile-card" aria-label="Profile card">
       <header class="card-header" data-testid="test-card-header">
-        <div class="card-cover" data-testid="test-card-cover" style="background-image: url('./avatar.jfif')"></div>
+        <div
+          class="card-cover"
+          data-testid="test-card-cover"
+          style="background-image: url('https://images.unsplash.com/photo-1518773553398-650c184e0bb3?auto=format&fit=crop&w=1200&q=80')"
+        ></div>
         <figure class="card-avatar-shell" data-testid="test-avatar-figure">
           <img
             class="card-avatar"
@@ -33,7 +37,7 @@
               accessible user experiences that feel simple and relatable.
             </p>
             <p class="card-time" data-testid="test-time-wrapper">
-              Current epoch time (ms):
+              Current time (in milliseconds):
               <time id="user-time" data-testid="test-user-time" aria-live="polite"></time>
             </p>
 
@@ -106,46 +110,6 @@
           </nav>
         </section>
 
-        <section class="card-section" id="experience" data-testid="test-experience-section" aria-label="Experience">
-          <div class="card-content" data-testid="test-experience-content">
-            <div class="card-subtitle" data-testid="test-experience-title">WORK EXPERIENCE</div>
-            <div class="card-timeline" data-testid="test-timeline">
-              <div class="card-item" data-year="2019" data-testid="test-exp-item-1">
-                <div class="card-item-title" data-testid="test-exp-title-1">
-                  Front-end Intern at <span>PixelCore</span>
-                </div>
-                <div class="card-item-desc" data-testid="test-exp-desc-1">
-                  Worked on responsive landing pages and reusable UI sections.
-                </div>
-              </div>
-              <div class="card-item" data-year="2021" data-testid="test-exp-item-2">
-                <div class="card-item-title" data-testid="test-exp-title-2">
-                  UI Developer at <span>SkillBridge</span>
-                </div>
-                <div class="card-item-desc" data-testid="test-exp-desc-2">
-                  Built clean onboarding interfaces and improved accessibility scores.
-                </div>
-              </div>
-              <div class="card-item" data-year="2023" data-testid="test-exp-item-3">
-                <div class="card-item-title" data-testid="test-exp-title-3">
-                  Frontend Engineer at <span>GrowthPay</span>
-                </div>
-                <div class="card-item-desc" data-testid="test-exp-desc-3">
-                  Implemented dashboard components and collaborated with product teams.
-                </div>
-              </div>
-              <div class="card-item" data-year="2025" data-testid="test-exp-item-4">
-                <div class="card-item-title" data-testid="test-exp-title-4">
-                  Senior Frontend Developer at <span>Freelance</span>
-                </div>
-                <div class="card-item-desc" data-testid="test-exp-desc-4">
-                  Delivered fast, accessible websites for startups and creators.
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         <section class="card-section" id="contact" data-testid="test-contact-section" aria-label="Contact">
           <div class="card-content" data-testid="test-contact-content">
             <div class="card-subtitle" data-testid="test-contact-title">CONTACT</div>
@@ -179,7 +143,7 @@
                 >
                   <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
                 </svg>
-                +234 801 234 5678
+                09131193359
               </div>
               <div class="card-contact" data-testid="test-contact-email">
                 <svg
@@ -195,7 +159,7 @@
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                   <path d="M22 6l-10 7L2 6" />
                 </svg>
-                larrydavidfrontend@gmail.com
+                larrydavid7730@gmail.com
               </div>
               <a
                 class="contact-me"
@@ -213,9 +177,6 @@
         <div class="card-buttons" data-testid="test-card-buttons">
           <button type="button" data-section="#about" class="is-active" data-testid="test-button-about">
             ABOUT
-          </button>
-          <button type="button" data-section="#experience" data-testid="test-button-experience">
-            EXPERIENCE
           </button>
           <button type="button" data-section="#contact" data-testid="test-button-contact">CONTACT</button>
         </div>
